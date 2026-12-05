@@ -1,14 +1,15 @@
 {
   "name": "chromadb",
   "package": "chromadb",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "title": "مكتبة chromadb — مكتبة chromadb للغة APL للغة APL",
   "description": "مكتبة chromadb للغة APL. كلمات عربية للغة APL تلف حزمة chromadb.",
   "entry": "chromadb_funcs.py",
   "license": "PSF-2.0",
   "python": ">=3.9",
   "requires": [
-    "chromadb"
+    "chromadb",
+    "opentelemetry-sdk"
   ],
   "libraries": [],
   "keywords": [
